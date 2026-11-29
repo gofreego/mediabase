@@ -13,7 +13,7 @@ import (
 
 const (
 	// Default expiry durations
-	defaultUploadExpiry   = 60 * time.Second   // 60 seconds for upload
+	defaultUploadExpiry   = 5 * time.Minute    // 5 minutes: storage checks it once the whole file has arrived, so slow links need the time
 	defaultDownloadExpiry = 3600 * time.Second // 1 hour for download
 )
 
